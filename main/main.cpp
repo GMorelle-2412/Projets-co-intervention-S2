@@ -7,3 +7,4 @@ int main(int argc, char *argv[])
     return app.exec();
 
 }
+///je suis sur le projet
